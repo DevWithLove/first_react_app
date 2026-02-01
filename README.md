@@ -68,3 +68,136 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# 📘 React.js Study Notes
+
+------------------------------------------------------------------------
+
+## 1. Big Picture: Why React?
+
+-   Learning JavaScript libraries can feel overwhelming.
+-   There are many choices and no clear step-by-step path.
+-   React.js is one of the most popular choices worldwide.
+
+### Learning Path Goals
+
+-   Start from JSX basics
+-   Learn core concepts (components, props, state)
+-   Move to hooks and data fetching
+-   Build real projects
+-   Build mobile apps (via React Native)
+
+------------------------------------------------------------------------
+
+## 2. What is React?
+
+-   React = Frontend JavaScript library for building user interfaces
+    (UI)
+-   Originally developed by Facebook
+-   Maintained by Meta and the open-source community
+
+### Strengths
+
+-   Easy to understand
+-   Cross-platform support
+-   Strong community
+-   Loved by developers
+
+### React vs Others
+
+-   Main competitors: Vue, Angular
+-   Mainly used for Single Page Applications (SPA)
+
+------------------------------------------------------------------------
+
+## 3. Key Idea: Virtual DOM
+
+-   Uses a Virtual DOM
+-   Faster than real DOM updates
+-   Updates only changed parts
+
+------------------------------------------------------------------------
+
+## 4. Prerequisites
+
+-   JavaScript (ES6+)
+-   import/export
+-   Arrow functions
+-   Destructuring
+-   Async/Await
+
+------------------------------------------------------------------------
+
+## 5. Components
+
+-   Component-based architecture
+-   Reusable UI parts
+-   Functional components preferred
+
+------------------------------------------------------------------------
+
+## 6. JSX
+
+-   HTML-like syntax in JavaScript
+-   Use className instead of class
+-   Use {} for expressions
+
+------------------------------------------------------------------------
+
+## 7. Setup
+
+``` bash
+npx create-react-app .
+npm start
+```
+
+------------------------------------------------------------------------
+
+## 8. Project Structure
+
+-   package.json
+-   node_modules
+-   public/
+-   src/
+
+------------------------------------------------------------------------
+
+## 9. Dynamic UI
+
+-   Variables in JSX
+-   Conditional rendering
+
+------------------------------------------------------------------------
+
+## 10. Props
+
+-   Pass data into components
+-   Similar to function arguments
+
+------------------------------------------------------------------------
+
+## 11. State
+
+``` jsx
+const [count, setCount] = useState(0);
+```
+
+------------------------------------------------------------------------
+
+## 12. Events
+
+-   onClick
+-   onChange
+
+------------------------------------------------------------------------
+
+## 13. useEffect
+
+``` jsx
+useEffect(() => {}, []);
+```
+
+------------------------------------------------------------------------
+
+# End of Notes
